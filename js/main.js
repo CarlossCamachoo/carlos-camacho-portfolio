@@ -126,6 +126,15 @@ const translations = {
   "dev.p1.t2": { es: "Agenda &amp; CRM", en: "Booking &amp; CRM" },
   "dev.p1.t3": { es: "Control de caja", en: "Cash control" },
 
+  "dev.pweb.title": { es: "Catálogo Web — Mafe Velásquez Estética", en: "Web Catalog — Mafe Velásquez Estética" },
+  "dev.pweb.desc": {
+    es: "Sitio público de catálogo y reservas, mobile-first: categorías interactivas (novias, quinceañeras, social día/noche) con galerías de fotos y video, servicios, zona de cobertura, preguntas frecuentes y un botón fijo de reserva por WhatsApp.",
+    en: "Public catalog and booking site, mobile-first: interactive categories (bridal, quinceañeras, day/night social) with photo and video galleries, services, coverage area, FAQ, and a persistent WhatsApp booking button."
+  },
+  "dev.pweb.t1": { es: "Diseño mobile-first", en: "Mobile-first design" },
+  "dev.pweb.t2": { es: "Catálogo interactivo", en: "Interactive catalog" },
+  "dev.pweb.link": { es: "Ver sitio en vivo ↗", en: "View live site ↗" },
+
   "dev.p2.desc": {
     es: "Panel de control construido para un negocio de dropshipping: pedidos, devoluciones, gasto en ads y ROAS, cierre mensual, CRM y plantillas de WhatsApp, hooks creativos y semáforo de KPIs con benchmarks de la industria.",
     en: "Control panel built for a dropshipping business: orders, returns, ad spend and ROAS, monthly close, CRM and WhatsApp templates, creative hooks, and a KPI traffic-light system with industry benchmarks."
