@@ -662,6 +662,19 @@ section { position: relative; z-index: 2; }
   object-position: top center;
 }
 
+.shot-frame-plain {
+  display: flex;
+  justify-content: center;
+  padding: 18px;
+  background: var(--bg-card);
+}
+.shot-frame-plain img {
+  width: auto;
+  max-width: 220px;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.6);
+}
+
 .project-body {
   padding: 40px;
   display: flex;
