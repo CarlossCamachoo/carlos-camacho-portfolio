@@ -4,6 +4,64 @@
    ============================================================ */
 
 const translations = {
+  "dev.elec.title": { es: "Rediseño web · Electroriente", en: "Website redesign · Electroriente" },
+  "dev.elec.desc": { es: "Rediseñé desde cero el sitio web de Electroriente, empresa de material eléctrico y automatización en Bucaramanga. El sitio reúne catálogo en línea, cotización de proyectos y atención por WhatsApp.", en: "I redesigned from scratch the website of Electroriente, an electrical supplies and automation company in Bucaramanga. The site brings together an online catalog, project quotes and WhatsApp support." },
+  "dev.elec.t1": { es: "Rediseño desde cero", en: "Redesign from scratch" },
+  "dev.elec.t2": { es: "Tienda en línea", en: "Online store" },
+  "how.s1.name": { es: "Investigación", en: "Research" },
+  "how.s1.l1": { es: "Estudio de mercado", en: "Market research" },
+  "how.s1.l2": { es: "Análisis de competencia", en: "Competitive analysis" },
+  "how.s1.l3": { es: "Ángulo y mensaje de la campaña", en: "Campaign angle and message" },
+  "how.s1.what": { es: "Antes de invertir, entiendo el mercado y qué está haciendo la competencia.", en: "Before investing, I understand the market and what competitors are doing." },
+  "how.proof": { es: "En la práctica", en: "In practice" },
+  "how.s1.proof": { es: "En Mafe Velásquez Estética moví el enfoque de Instagram: de tratamientos faciales a maquillaje y peinado de eventos.", en: "At Mafe Velásquez Estética I shifted the Instagram focus from facial treatments to event makeup and hairstyling." },
+  "how.s2.name": { es: "Contenido", en: "Content" },
+  "how.s2.l1": { es: "Creativos y copy persuasivo", en: "Creatives and persuasive copy" },
+  "how.s2.l2": { es: "Plan de perfil: bio, destacadas y grid", en: "Profile plan: bio, highlights and grid" },
+  "how.s2.l3": { es: "Mensajes de cierre por WhatsApp", en: "WhatsApp closing messages" },
+  "how.s2.what": { es: "Convierto el ángulo en piezas y textos pensados para que la persona escriba.", en: "I turn the angle into creatives and copy designed to get people to message." },
+  "how.s2.proof": { es: "Plantillas de copy, recordatorios de citas y mensajes de cierre con tono cálido y sentido de urgencia.", en: "Copy templates, appointment reminders and closing messages with a warm, urgent tone." },
+  "how.s3.name": { es: "Pauta", en: "Paid media" },
+  "how.s3.l1": { es: "Meta Ads y TikTok Ads", en: "Meta Ads and TikTok Ads" },
+  "how.s3.l2": { es: "Presupuestos CBO y ABO", en: "CBO and ABO budgets" },
+  "how.s3.l3": { es: "Optimización de CPA y ROAS", en: "CPA and ROAS optimization" },
+  "how.s3.what": { es: "Lanzo, leo los datos y ajusto según cómo responde cada conjunto de anuncios.", en: "I launch, read the data and adjust based on how each ad set responds." },
+  "how.s3.proof": { es: "Una campaña de Mafe Velásquez generó 182 conversaciones a $1.242 COP cada una.", en: "One Mafe Velásquez campaign generated 182 conversations at $1,242 COP each." },
+  "how.s4.name": { es: "Automatización", en: "Automation" },
+  "how.s4.l1": { es: "Agenda, caja y clientes en un solo lugar", en: "Calendar, cash and clients in one place" },
+  "how.s4.l2": { es: "Recordatorios por WhatsApp", en: "WhatsApp reminders" },
+  "how.s4.l3": { es: "Paneles y reportes con APIs", en: "Dashboards and reports via APIs" },
+  "how.s4.what": { es: "Lo repetitivo lo convierto en software, para que el negocio no dependa de la memoria.", en: "I turn repetitive work into software, so the business does not depend on memory." },
+  "how.s4.proof": { es: "El sistema de gestión de Mafe Velásquez reemplazó hojas de cálculo y mensajes manuales.", en: "The Mafe Velásquez management system replaced spreadsheets and manual messages." },
+  "how.note": { es: "Toca cada paso para ver qué hago y un ejemplo real.", en: "Tap each step to see what I do, with a real example." },
+  "how.kicker": { es: "Método", en: "Method" },
+  "how.title": { es: "Cómo trabajo, paso a paso", en: "How I work, step by step" },
+  "case.h1": { es: "El reto", en: "The challenge" },
+  "case.p1": { es: "Mafe Velásquez Estética, maquillaje y peinado a domicilio, venía de meses justos de ingresos.", en: "Mafe Velásquez Estética, a mobile makeup and hairstyling business, had been through months of tight income." },
+  "case.h2": { es: "Lo que hice", en: "What I did" },
+  "case.p2": { es: "Campañas en Meta Ads hacia WhatsApp, nuevo enfoque de Instagram en eventos y mensajes de cierre y recordatorio.", en: "Meta Ads campaigns driving to WhatsApp, a new event-focused Instagram strategy, and closing and reminder messages." },
+  "case.h3": { es: "El resultado", en: "The result" },
+  "case.p3": { es: "182 conversaciones iniciadas con $225.998 COP, a $1.242 cada una. En palabras de la clienta: «fue un antes y un después para mi negocio».", en: "182 conversations started with $225,998 COP, at $1,242 each. In the client’s words: “a before-and-after for my business”." },
+  "explain.spend": { es: "Lo que Meta cobró por mostrar los anuncios de esta campaña.", en: "What Meta charged to show this campaign's ads." },
+  "explain.results": { es: "Conversaciones por mensaje que se iniciaron, el objetivo de la campaña.", en: "Messaging conversations started, the goal of the campaign." },
+  "explain.cpr": { es: "Cuánto costó cada conversación: inversión dividida entre resultados.", en: "What each conversation cost: spend divided by results." },
+  "explain.msg": { es: "El porcentaje que Meta reporta en la columna «% de Mensajes» de la captura.", en: "The percentage Meta reports in the “% of Messages” column of the screenshot." },
+  "explain.clicks": { es: "Personas distintas que hicieron clic en el enlace del anuncio.", en: "Distinct people who clicked the ad link." },
+  "explain.hint": { es: "Toca una métrica para ver qué significa.", en: "Tap a metric to see what it means." },
+  "results.goal": { es: "Objetivo: conversaciones", en: "Goal: conversations" },
+  "faq.q1": { es: "¿Trabajas remoto o presencial?", en: "Do you work remotely or on-site?" },
+  "faq.a1": { es: "Ambos. Estoy en Floridablanca / Bucaramanga, Colombia, y puedo trabajar remoto.", en: "Both. I am based in Floridablanca / Bucaramanga, Colombia, and can work remotely." },
+  "faq.q2": { es: "¿En qué plataformas haces pauta?", en: "Which ad platforms do you use?" },
+  "faq.a2": { es: "Meta Ads (Facebook e Instagram) y TikTok Ads, con presupuestos CBO y ABO.", en: "Meta Ads (Facebook and Instagram) and TikTok Ads, with CBO and ABO budgets." },
+  "faq.q3": { es: "¿Qué haces antes de gastar en anuncios?", en: "What do you do before spending on ads?" },
+  "faq.a3": { es: "Investigo el mercado y analizo a la competencia para definir el mensaje y el contenido.", en: "I research the market and analyze competitors to define the message and content." },
+  "faq.q4": { es: "¿Puedes automatizar procesos o crear herramientas?", en: "Can you automate processes or build tools?" },
+  "faq.a4": { es: "Sí. He construido sistemas de gestión, paneles de control y automatizaciones con APIs apoyándome en IA. Están en la sección de proyectos.", en: "Yes. I have built management systems, dashboards and API automations with the help of AI. See the projects section." },
+  "faq.q5": { es: "¿Hablas inglés?", en: "Do you speak English?" },
+  "faq.a5": { es: "Español nativo e inglés intermedio B2.", en: "Native Spanish and intermediate (B2) English." },
+  "faq.kicker": { es: "Preguntas frecuentes", en: "FAQ" },
+  "faq.title": { es: "Lo que suelen preguntarme", en: "What people usually ask" },
+  "nav.method": { es: "Método", en: "Method" },
   "nav.about":   { es: "Sobre mí",      en: "About" },
   "nav.experience": { es: "Experiencia", en: "Experience" },
   "nav.projects": { es: "Proyectos",    en: "Projects" },
@@ -14,24 +72,18 @@ const translations = {
   "nav.cv":      { es: "CV (PDF)",      en: "Resume (PDF)" },
 
   "hero.kicker": { es: "Growth Marketer Full-Stack · Investigación, Contenido &amp; Automatización con IA", en: "Full-Stack Growth Marketer · Research, Content &amp; AI Automation" },
-  "hero.title":  {
-    es: "Investigo el mercado y creo lo que convierte.<br>Escalo con pauta digital — y <em>construyo</em> el software que lo sostiene.",
-    en: "I research the market and create what converts.<br>I scale with paid media — and <em>build</em> the software that runs it."
-  },
-  "hero.sub": {
-    es: "Antes de invertir un peso en pauta, investigo el mercado y analizo a la competencia. Diseño el contenido que convierte, gestiono presupuestos CBO/ABO en Meta Ads y TikTok Ads, y automatizo con IA los procesos que la mayoría de traffickers tercerizan. Investigación, contenido, pauta, automatización y desarrollo — todo en un solo equipo: yo.",
-    en: "Before spending a single dollar on ads, I research the market and analyze the competition. I design content that converts, manage CBO/ABO budgets on Meta Ads and TikTok Ads, and use AI to automate the processes most traffickers outsource. Research, content, paid media, automation and development — all in one team: me."
-  },
+  "hero.title":  { es: "Investigo el mercado, escalo con pauta y <em>construyo</em> el software detrás.", en: "I research the market, scale with paid media and <em>build</em> the software behind it." },
+  "hero.sub": { es: "Antes de invertir un peso, estudio el mercado y la competencia. Luego creo el contenido, pauto en Meta y TikTok Ads y automatizo con IA lo que normalmente se terceriza.", en: "Before spending anything, I study the market and the competition. Then I create the content, run Meta and TikTok Ads, and use AI to automate what usually gets outsourced." },
   "hero.ctaProjects": { es: "Ver lo que he construido", en: "See what I've built" },
   "hero.ctaContact": { es: "Hablemos por WhatsApp", en: "Let's talk on WhatsApp" },
   "hero.available": { es: "Disponible", en: "Available" },
-  "hero.availableSub": { es: "— remoto o presencial", en: "— remote or on-site" },
+  "hero.availableSub": { es: "· remoto o presencial", en: "· remote or on-site" },
   "hero.location": { es: "Floridablanca / Bucaramanga, Colombia", en: "Floridablanca / Bucaramanga, Colombia" },
   "hero.langs": { es: "Español nativo · Inglés B2", en: "Native Spanish · B2 English" },
   "hero.photoTag": { es: "Research · Contenido · Pauta · IA", en: "Research · Content · Paid Media · AI" },
 
-  "stats.spend": { es: "Administrados en pauta (Meta Ads)", en: "Managed in Meta Ads spend" },
-  "stats.results": { es: "Resultados generados en campañas activas", en: "Results generated in active campaigns" },
+  "stats.spend": { es: "COP administrados en pauta (Meta Ads)", en: "COP managed in Meta Ads spend" },
+  "stats.results": { es: "Conversaciones iniciadas en 2 campañas", en: "Conversations started across 2 campaigns" },
   "stats.apps": { es: "Productos de software construidos con IA", en: "Software products built with AI" },
 
   "about.kicker": { es: "Perfil profesional", en: "Professional profile" },
@@ -62,10 +114,7 @@ const translations = {
 
   "exp.kicker": { es: "Experiencia", en: "Experience" },
   "exp.title": { es: "Experiencia laboral", en: "Work experience" },
-  "exp.note": {
-    es: "Desde pauta digital hasta cierre de ventas — cada rol sumó una pieza del sistema completo que opero hoy.",
-    en: "From paid media to closing sales — every role added a piece of the full system I run today."
-  },
+  "exp.note": { es: "De la pauta digital al cierre de ventas: cada rol sumó una pieza de cómo trabajo hoy.", en: "From paid media to closing sales: every role added a piece of how I work today." },
 
   "exp.job1.date": { es: "May. 2025 — Ene. 2026", en: "May 2025 — Jan 2026" },
   "exp.job1.role": { es: "Especialista en Pauta Digital (Trafficker)", en: "Digital Advertising Specialist (Media Buyer)" },
@@ -152,9 +201,8 @@ const translations = {
   "dev.p3.t2": { es: "Finanzas personales", en: "Personal finance" },
 
   "results.kicker": { es: "Resultados de campañas", en: "Campaign results" },
-  "results.title": { es: "Resultados de campañas reales", en: "Real campaign results" },
-  "results.note": { es: "Capturas directas de Meta Ads Manager, sin editar.", en: "Direct, unedited screenshots from Meta Ads Manager." },
-  "results.active": { es: "● Activa", en: "● Active" },
+  "results.title": { es: "Un caso, de principio a fin", en: "One case, start to finish" },
+  "results.note": { es: "Capturas de Meta Ads Manager. Toca una para ampliarla y cada métrica para entenderla.", en: "Meta Ads Manager screenshots. Tap one to enlarge it, and any metric to understand it." },
   "results.spend": { es: "Invertido", en: "Spent" },
   "results.results": { es: "Resultados", en: "Results" },
   "results.cpr": { es: "Costo/resultado", en: "Cost/result" },
@@ -269,7 +317,7 @@ function initReveal() {
         }
       });
     },
-    { threshold: 0.15 }
+    { threshold: 0.05 }
   );
   items.forEach((el) => io.observe(el));
 }
@@ -322,20 +370,96 @@ function initCounters() {
 
 function initMobileNav() {
   const burger = document.getElementById("burger");
-  const links = document.querySelector(".nav-links");
+  const links = document.getElementById("nav-links");
   if (!burger || !links) return;
-  burger.addEventListener("click", () => {
-    const open = links.style.display === "flex";
-    links.style.display = open ? "none" : "flex";
-    links.style.position = "absolute";
-    links.style.top = "100%";
-    links.style.left = "0";
-    links.style.right = "0";
-    links.style.flexDirection = "column";
-    links.style.background = "rgba(10,11,15,0.98)";
-    links.style.padding = "20px 32px";
-    links.style.borderBottom = "1px solid var(--border)";
+  const setOpen = (open) => {
+    links.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+  };
+  burger.addEventListener("click", () => setOpen(!links.classList.contains("open")));
+  links.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && links.classList.contains("open")) { setOpen(false); burger.focus(); }
   });
+}
+
+function initScroll() {
+  const bar = document.querySelector(".scroll-progress");
+  const mobileBar = document.querySelector(".mobile-bar");
+  const contact = document.getElementById("contacto");
+  const links = [...document.querySelectorAll(".nav-links a")];
+  const targets = links.map((a) => document.querySelector(a.getAttribute("href")));
+  let queued = false;
+  const update = () => {
+    queued = false;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    if (bar) bar.style.transform = `scaleX(${max > 0 ? Math.min(scrollY / max, 1) : 0})`;
+    let current = -1;
+    targets.forEach((el, i) => { if (el && el.getBoundingClientRect().top <= innerHeight * 0.4) current = i; });
+    links.forEach((a, i) => {
+      if (i === current) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+    if (mobileBar && contact) mobileBar.classList.toggle("hidden", contact.getBoundingClientRect().top < innerHeight * 0.8);
+  };
+  addEventListener("scroll", () => {
+    if (!queued) { queued = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  addEventListener("resize", update);
+  update();
+}
+
+function initSteps() {
+  const tabs = [...document.querySelectorAll('.step-tabs [role="tab"]')];
+  if (!tabs.length) return;
+  const select = (tab) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => select(tab));
+    tab.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      select(next);
+      next.focus();
+    });
+  });
+  select(tabs[0]);
+}
+
+function initMetrics() {
+  document.querySelectorAll(".result-card").forEach((card) => {
+    const out = card.querySelector(".metric-explain");
+    const buttons = card.querySelectorAll(".metric");
+    buttons.forEach((btn) => btn.addEventListener("click", () => {
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      const key = "explain." + btn.dataset.explain;
+      out.setAttribute("data-i18n", key);
+      out.textContent = translations[key][document.documentElement.lang];
+    }));
+  });
+}
+
+function initLightbox() {
+  const dialog = document.querySelector(".lightbox");
+  if (!dialog || !dialog.showModal) return;
+  const big = dialog.querySelector("img");
+  document.querySelectorAll(".result-shot").forEach((shot) => {
+    shot.addEventListener("click", () => {
+      const img = shot.querySelector("img");
+      big.src = img.src;
+      big.alt = img.alt;
+      dialog.showModal();
+    });
+  });
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -343,4 +467,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initReveal();
   initCounters();
   initMobileNav();
+  initScroll();
+  initSteps();
+  initMetrics();
+  initLightbox();
 });
