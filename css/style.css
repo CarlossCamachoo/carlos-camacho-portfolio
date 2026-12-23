@@ -1087,6 +1087,13 @@ button.result-shot { display: block; width: 100%; background: none; padding: 0; 
 .lightbox-scroll { overflow-x: auto; }
 .lightbox-scroll img { width: 100%; min-width: 900px; }
 
+/* ---------- Gallery with zoom ---------- */
+.project-media.shot-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-content: center; }
+.shot-zoom { display: block; padding: 0; cursor: zoom-in; }
+.shot-zoom:first-child { grid-column: 1 / -1; }
+.shot-zoom img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+.shot-zoom:first-child img { aspect-ratio: 12 / 5; }
+
 /* ---------- FAQ ---------- */
 .faq { max-width: 780px; }
 .faq-item { border-bottom: 1px solid var(--border); }

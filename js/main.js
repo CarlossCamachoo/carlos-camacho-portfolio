@@ -451,7 +451,7 @@ function initLightbox() {
   const dialog = document.querySelector(".lightbox");
   if (!dialog || !dialog.showModal) return;
   const big = dialog.querySelector("img");
-  document.querySelectorAll(".result-shot").forEach((shot) => {
+  document.querySelectorAll(".result-shot, .shot-zoom").forEach((shot) => {
     shot.addEventListener("click", () => {
       const img = shot.querySelector("img");
       big.src = img.src;
