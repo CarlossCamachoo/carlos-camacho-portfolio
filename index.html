@@ -26,8 +26,9 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#4157ac">
+<link rel="stylesheet" href="css/style.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,196 +59,158 @@
 </head>
 <body>
 
+<a class="skip" href="#proyectos" data-i18n="ui.skip">Saltar a los proyectos</a>
+
 <nav class="nav">
-  <a href="#top" class="nav-logo">Carlos<span>.</span>Camacho</a>
-  <div class="nav-links" id="nav-links">
-    <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
-    <a href="#metodo" data-i18n="nav.method">Método</a>
-    <a href="#resultados" data-i18n="nav.results">Resultados</a>
-    <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
-    <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
-    <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
-    <a href="#contacto" data-i18n="nav.contact">Contacto</a>
-  </div>
-  <div class="nav-right">
-    <div class="lang-toggle">
-      <button type="button" data-lang-btn="es" class="active">ES</button>
-      <button type="button" data-lang-btn="en">EN</button>
+  <div class="wrap nav-inner">
+    <a href="#top" class="nav-logo">Carlos Camacho</a>
+    <div class="nav-links" id="nav-links">
+      <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+      <a href="#resultados" data-i18n="nav.results">Resultados</a>
+      <a href="#metodo" data-i18n="nav.method">Método</a>
+      <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
     </div>
-    <a class="nav-cta nav-cta-ghost" href="Carlos-Camacho-CV.pdf" download data-i18n="nav.cv">CV (PDF)</a>
-    <a class="nav-cta" href="https://wa.me/573013108268" target="_blank" rel="noopener" data-i18n="nav.cta">WhatsApp</a>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button type="button" data-lang-btn="es" class="active">ES</button>
+        <button type="button" data-lang-btn="en">EN</button>
+      </div>
+      <a class="nav-link-cv" href="Carlos-Camacho-CV.pdf" download data-i18n="nav.cv">CV (PDF)</a>
+      <a class="btn btn-primary btn-small nav-cta" href="https://wa.me/573013108268" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <button type="button" class="nav-burger" id="burger" aria-label="Menú" aria-controls="nav-links" aria-expanded="false"><span></span><span></span></button>
   </div>
-  <button type="button" class="nav-burger" id="burger" aria-label="Menú" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
-  <div class="scroll-progress" aria-hidden="true"></div>
 </nav>
 
 <header class="hero" id="top">
-  <div class="hero-glow"></div>
-  <div class="hero-grid"></div>
-  <div class="container hero-inner">
-    <div>
-      <div class="hero-eyebrow kicker" data-i18n="hero.kicker">Growth Marketer Full-Stack · Investigación, Contenido &amp; Automatización con IA</div>
-      <h1 class="hero-title" data-i18n="hero.title">Investigo el mercado, escalo con pauta y <em>construyo</em> el software detrás.</h1>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="hero-role" data-i18n="hero.role">Growth Marketer Full-Stack</p>
+      <h1 class="hero-title" data-i18n="hero.title">Investigo el mercado, escalo con pauta y <em>construyo</em> el software detrás</h1>
       <p class="hero-sub" data-i18n="hero.sub">Antes de invertir un peso, estudio el mercado y la competencia. Luego creo el contenido, pauto en Meta y TikTok Ads y automatizo con IA lo que normalmente se terceriza.</p>
       <div class="hero-actions">
         <a href="#proyectos" class="btn btn-primary" data-i18n="hero.ctaProjects">Ver lo que he construido</a>
         <a href="https://wa.me/573013108268" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="hero.ctaContact">Hablemos por WhatsApp</a>
       </div>
-      <div class="hero-meta">
-        <span><span class="dot-live"></span><strong data-i18n="hero.available">Disponible</strong> <span data-i18n="hero.availableSub">· remoto o presencial</span></span>
-        <span data-i18n="hero.location">Floridablanca / Bucaramanga, Colombia</span>
-        <span data-i18n="hero.langs">Español nativo · Inglés B2</span>
-      </div>
+      <p class="hero-meta"><span class="dot-live"></span><strong data-i18n="hero.available">Disponible</strong> <span data-i18n="hero.availableSub">· remoto o presencial</span> · <span data-i18n="hero.location">Floridablanca / Bucaramanga, Colombia</span></p>
     </div>
-    <div class="hero-photo-wrap">
-      <div class="hero-photo">
-        <img src="assets/profile-photo.jpg" alt="Carlos Camacho">
+    <figure class="portrait">
+      <img src="assets/profile-photo.jpg" alt="Carlos Camacho" width="591" height="591">
+    </figure>
+  </div>
+  <div class="wrap">
+    <dl class="proof">
+      <div>
+        <dt>$268.564 <small>COP</small></dt>
+        <dd><span data-i18n="stats.spend">Administrados en Meta Ads</span> <a href="#resultados" data-i18n="proof.see">Ver resultados</a></dd>
       </div>
-      <div class="hero-photo-tag" data-i18n="hero.photoTag">Research · Contenido · Pauta · IA</div>
-    </div>
+      <div>
+        <dt>318</dt>
+        <dd><span data-i18n="stats.results">Conversaciones iniciadas en 2 campañas</span> <a href="#resultados" data-i18n="proof.see">Ver resultados</a></dd>
+      </div>
+      <div>
+        <dt>4</dt>
+        <dd><span data-i18n="stats.apps">Herramientas y automatizaciones creadas con IA</span> <a href="#proyectos" data-i18n="proof.seeProjects">Ver proyectos</a></dd>
+      </div>
+    </dl>
   </div>
 </header>
 
-<div class="stat-strip">
-  <div class="container stat-strip-inner">
-    <div class="stat-cell">
-      <div class="stat-num">$<span class="js-count" data-target="268564">0</span></div>
-      <div class="stat-label" data-i18n="stats.spend">COP administrados en pauta (Meta Ads)</div>
-    </div>
-    <div class="stat-cell">
-      <div class="stat-num"><span class="js-count" data-target="318">0</span></div>
-      <div class="stat-label" data-i18n="stats.results">Conversaciones iniciadas en 2 campañas</div>
-    </div>
-    <div class="stat-cell">
-      <div class="stat-num"><span class="js-count" data-target="4">0</span></div>
-      <div class="stat-label" data-i18n="stats.apps">Productos de software construidos con IA</div>
-    </div>
-  </div>
-</div>
-
 <main>
 
-<section class="section" id="sobre-mi">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="about.kicker">Perfil profesional</div>
-        <h2 class="section-title" data-i18n="about.title">Un equipo de una sola persona</h2>
-      </div>
+<section class="section" id="proyectos">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="dev.title">Proyectos</h2>
+      <p data-i18n="dev.note">Sitios y herramientas para negocios reales: toca una imagen para verla en grande o visita el sitio</p>
     </div>
-    <div class="about-grid" data-reveal>
-      <div class="about-text">
-        <p data-i18n="about.p1"><strong>Growth marketer full-stack</strong> con experiencia gestionando presupuestos CBO y ABO en Meta Ads y TikTok Ads, optimizando ROAS y CPA. Antes de escalar cualquier campaña, investigo el mercado y analizo a la competencia para que la estrategia y el contenido conecten con lo que la marca realmente necesita.</p>
-        <p data-i18n="about.p2">Mi diferencial es que uso inteligencia artificial no solo para apoyar la ejecución de pauta, sino para <strong>construir mis propias herramientas</strong>: sistemas de gestión, paneles de control y automatizaciones de reportes mediante APIs que agilizan la atención y el seguimiento a clientes.</p>
-        <p data-i18n="about.p3">Busco una posición donde pueda gestionar cuentas publicitarias, automatizar procesos operativos y aportar directamente a la rentabilidad de la marca.</p>
+
+    <article class="work work-lead">
+      <a class="shot" href="https://www.electroriente.com.co/" target="_blank" rel="noopener" data-reveal>
+        <img src="assets/electroriente.jpg" alt="Página de inicio de Electroriente, rediseñada" width="1280" height="800">
+      </a>
+      <div class="work-text">
+        <h3 data-i18n="dev.elec.title">Rediseño web · Electroriente</h3>
+        <div>
+          <p data-i18n="dev.elec.desc">Rediseñé desde cero el sitio web de Electroriente, empresa de material eléctrico y automatización en Bucaramanga. El sitio reúne catálogo en línea, cotización de proyectos y atención por WhatsApp.</p>
+          <p class="meta"><span data-i18n="dev.elec.t1">Rediseño desde cero</span><span data-i18n="dev.elec.t2">Tienda en línea</span></p>
+          <a href="https://www.electroriente.com.co/" target="_blank" rel="noopener" class="link" data-i18n="dev.pweb.link">Ver sitio en vivo ↗</a>
+        </div>
       </div>
-      <div class="about-facts">
-        <div class="about-fact"><span class="about-fact-label" data-i18n="about.f1l">Ubicación</span><span class="about-fact-value" data-i18n="about.f1v">Floridablanca / Bucaramanga, Santander, Colombia</span></div>
-        <div class="about-fact"><span class="about-fact-label" data-i18n="about.f2l">Disponibilidad</span><span class="about-fact-value" data-i18n="about.f2v">Remoto o presencial</span></div>
-        <div class="about-fact"><span class="about-fact-label" data-i18n="about.f3l">Plataformas</span><span class="about-fact-value">Meta Ads · TikTok Ads · Shopify</span></div>
-        <div class="about-fact"><span class="about-fact-label" data-i18n="about.f4l">Diferencial</span><span class="about-fact-value" data-i18n="about.f4v">Investigación + contenido + software con IA</span></div>
-        <div class="about-fact"><span class="about-fact-label" data-i18n="about.f5l">Idiomas</span><span class="about-fact-value" data-i18n="about.f5v">Español nativo · Inglés B2</span></div>
-        <div class="about-fact"><span class="about-fact-label" data-i18n="about.f6l">Metodología</span><span class="about-fact-value" data-i18n="about.f6v">Investigación → Contenido → Pauta → Automatización</span></div>
+    </article>
+
+    <article class="work">
+      <div class="gallery gallery-3" data-reveal>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: nueva cotización en Chispa"><img src="assets/app-chispa-cotizar.jpg" alt="Pantalla de nueva cotización en Chispa con la lista de materiales" loading="lazy" width="1600" height="994"></button>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: estadísticas de Chispa"><img src="assets/app-chispa-estadisticas.jpg" alt="Estadísticas con el recorrido de las cotizaciones" loading="lazy" width="1600" height="577"></button>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: historial de cotizaciones"><img src="assets/app-chispa-historial.jpg" alt="Historial de cotizaciones con los datos ocultos" loading="lazy" width="1600" height="994"></button>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: creación de clientes"><img src="assets/app-chispa-clientes.jpg" alt="Formulario para crear un cliente en Odoo" loading="lazy" width="1600" height="630"></button>
       </div>
+      <div class="work-text">
+        <h3 data-i18n="dev.chispa.title">Chispa · Cotizador para Electroriente</h3>
+        <div>
+          <p data-i18n="dev.chispa.desc">Aplicación conectada a Odoo para armar cotizaciones de material eléctrico: el asesor pega la lista o sube un Excel, PDF, Word o foto, Chispa busca los productos y deja el borrador listo para revisar. También crea clientes a partir del RUT y muestra qué falta por cerrar.</p>
+          <p class="meta"><span data-i18n="dev.chispa.t1">Conectado a Odoo</span><span data-i18n="dev.chispa.t2">Lee Excel, PDF, Word y fotos</span><span data-i18n="dev.chispa.t3">Estadísticas de cierre</span></p>
+          <p class="note" data-i18n="dev.chispa.note">Los datos de clientes, los valores y el nombre del asesor están ocultos</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="gallery" data-reveal>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: inicio del sistema de gestión"><img src="assets/app-mafe-inicio.jpg" alt="Inicio del sistema de gestión con el resumen del día" loading="lazy" width="1600" height="668"></button>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: agenda de citas"><img src="assets/app-mafe-agenda.jpg" alt="Agenda mensual de citas" loading="lazy" width="1600" height="876"></button>
+        <button type="button" class="shot shot-zoom" aria-label="Ampliar: base de clientas"><img src="assets/app-mafe-clientes.jpg" alt="Base de clientas con los datos ocultos" loading="lazy" width="1600" height="996"></button>
+      </div>
+      <div class="work-text">
+        <h3 data-i18n="dev.p1.title">Sistema de gestión · Mafe Velásquez Estética</h3>
+        <div>
+          <p data-i18n="dev.p1.desc">Panel de administración a medida para un negocio de maquillaje y peinado a domicilio: agenda de citas, control de caja, gestión de clientes y recordatorios automáticos por WhatsApp. Reemplazó hojas de cálculo y mensajes manuales por un flujo centralizado.</p>
+          <p class="meta"><span data-i18n="dev.p1.t1">Automatización WhatsApp</span><span data-i18n="dev.p1.t2">Agenda &amp; CRM</span><span data-i18n="dev.p1.t3">Control de caja</span></p>
+          <p class="note" data-i18n="ui.privacy">Los datos de las clientas están ocultos en las capturas</p>
+        </div>
+      </div>
+    </article>
+
+    <div class="work-grid">
+      <article class="work-card work-phone">
+        <a class="shot" href="https://mafevelasquez.com/" target="_blank" rel="noopener" data-reveal><img src="assets/mafe-web-mobile.jpg" alt="Catálogo web de Mafe Velásquez Estética en un celular" loading="lazy" width="589" height="1280"></a>
+        <h3 data-i18n="dev.pweb.title">Catálogo web · Mafe Velásquez Estética</h3>
+        <p data-i18n="dev.pweb.desc">Sitio público de catálogo y reservas, mobile-first: categorías interactivas (novias, quinceañeras, social día/noche) con galerías de fotos y video, servicios, zona de cobertura, preguntas frecuentes y un botón fijo de reserva por WhatsApp.</p>
+        <a href="https://mafevelasquez.com/" target="_blank" rel="noopener" class="link" data-i18n="dev.pweb.link">Ver sitio en vivo ↗</a>
+      </article>
+      <article class="work-card work-frame">
+          <button type="button" class="shot shot-zoom" data-reveal aria-label="Ampliar: Finanzas"><img src="assets/app-finanzas-libro-mayor.png" alt="Panel de finanzas con las cifras ocultas" loading="lazy"></button>
+          <h3 data-i18n="dev.p3.title">Finanzas · Libro Mayor</h3>
+          <p data-i18n="dev.p3.desc">Aplicación de finanzas personales que sincroniza automáticamente transacciones de tarjetas y cuentas bancarias directamente desde el correo del usuario, categoriza gastos y presenta el balance mensual en un dashboard claro.</p>
+        </article>
     </div>
   </div>
 </section>
 
-<section class="section" id="metodo">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="how.kicker">Método</div>
-        <h2 class="section-title" data-i18n="how.title">Cómo trabajo, paso a paso</h2>
-      </div>
-      <p class="section-note" data-i18n="how.note">Toca cada paso para ver qué hago y un ejemplo real.</p>
-    </div>
-    <div class="steps" data-reveal>
-      <div class="step-tabs" role="tablist" aria-label="Método">
-        <button type="button" role="tab" id="step-tab-1" aria-controls="step-1" aria-selected="true"><span class="step-n">1</span><span data-i18n="how.s1.name">Investigación</span></button>
-        <button type="button" role="tab" id="step-tab-2" aria-controls="step-2" aria-selected="false"><span class="step-n">2</span><span data-i18n="how.s2.name">Contenido</span></button>
-        <button type="button" role="tab" id="step-tab-3" aria-controls="step-3" aria-selected="false"><span class="step-n">3</span><span data-i18n="how.s3.name">Pauta</span></button>
-        <button type="button" role="tab" id="step-tab-4" aria-controls="step-4" aria-selected="false"><span class="step-n">4</span><span data-i18n="how.s4.name">Automatización</span></button>
-      </div>
-      <div class="step-panel" role="tabpanel" id="step-1" aria-labelledby="step-tab-1">
-        <div>
-          <p class="step-what" data-i18n="how.s1.what">Antes de invertir, entiendo el mercado y qué está haciendo la competencia.</p>
-          <ul class="tl-list"><li data-i18n="how.s1.l1">Estudio de mercado</li><li data-i18n="how.s1.l2">Análisis de competencia</li><li data-i18n="how.s1.l3">Ángulo y mensaje de la campaña</li></ul>
-        </div>
-        <div class="step-proof">
-          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
-          <p data-i18n="how.s1.proof">En Mafe Velásquez Estética moví el enfoque de Instagram: de tratamientos faciales a maquillaje y peinado de eventos.</p>
-        </div>
-      </div>
-      <div class="step-panel" role="tabpanel" id="step-2" aria-labelledby="step-tab-2">
-        <div>
-          <p class="step-what" data-i18n="how.s2.what">Convierto el ángulo en piezas y textos pensados para que la persona escriba.</p>
-          <ul class="tl-list"><li data-i18n="how.s2.l1">Creativos y copy persuasivo</li><li data-i18n="how.s2.l2">Plan de perfil: bio, destacadas y grid</li><li data-i18n="how.s2.l3">Mensajes de cierre por WhatsApp</li></ul>
-        </div>
-        <div class="step-proof">
-          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
-          <p data-i18n="how.s2.proof">Plantillas de copy, recordatorios de citas y mensajes de cierre con tono cálido y sentido de urgencia.</p>
-        </div>
-      </div>
-      <div class="step-panel" role="tabpanel" id="step-3" aria-labelledby="step-tab-3">
-        <div>
-          <p class="step-what" data-i18n="how.s3.what">Lanzo, leo los datos y ajusto según cómo responde cada conjunto de anuncios.</p>
-          <ul class="tl-list"><li data-i18n="how.s3.l1">Meta Ads y TikTok Ads</li><li data-i18n="how.s3.l2">Presupuestos CBO y ABO</li><li data-i18n="how.s3.l3">Optimización de CPA y ROAS</li></ul>
-        </div>
-        <div class="step-proof">
-          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
-          <p data-i18n="how.s3.proof">Una campaña de Mafe Velásquez generó 182 conversaciones a $1.242 COP cada una.</p>
-        </div>
-      </div>
-      <div class="step-panel" role="tabpanel" id="step-4" aria-labelledby="step-tab-4">
-        <div>
-          <p class="step-what" data-i18n="how.s4.what">Lo repetitivo lo convierto en software, para que el negocio no dependa de la memoria.</p>
-          <ul class="tl-list"><li data-i18n="how.s4.l1">Agenda, caja y clientes en un solo lugar</li><li data-i18n="how.s4.l2">Recordatorios por WhatsApp</li><li data-i18n="how.s4.l3">Paneles y reportes con APIs</li></ul>
-        </div>
-        <div class="step-proof">
-          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
-          <p data-i18n="how.s4.proof">El sistema de gestión de Mafe Velásquez reemplazó hojas de cálculo y mensajes manuales.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="resultados">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="results.kicker">Resultados de campañas</div>
-        <h2 class="section-title" data-i18n="results.title">Un caso, de principio a fin</h2>
-      </div>
-      <p class="section-note" data-i18n="results.note">Capturas de Meta Ads Manager. Toca una para ampliarla y cada métrica para entenderla.</p>
+<section class="section section-alt" id="resultados">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="results.title">Resultados de campañas</h2>
+      <p data-i18n="results.note">Cifras de Meta Ads Manager en pesos colombianos: abre la captura original o toca una cifra para saber qué significa</p>
     </div>
 
-    <ol class="case" data-reveal>
-      <li>
-        <h3 data-i18n="case.h1">El reto</h3>
-        <p data-i18n="case.p1">Mafe Velásquez Estética, maquillaje y peinado a domicilio, venía de meses justos de ingresos.</p>
-      </li>
-      <li>
-        <h3 data-i18n="case.h2">Lo que hice</h3>
-        <p data-i18n="case.p2">Campañas en Meta Ads hacia WhatsApp, nuevo enfoque de Instagram en eventos y mensajes de cierre y recordatorio.</p>
-      </li>
-      <li>
-        <h3 data-i18n="case.h3">El resultado</h3>
-        <p data-i18n="case.p3">182 conversaciones iniciadas con $225.998 COP, a $1.242 cada una. En palabras de la clienta: «fue un antes y un después para mi negocio».</p>
-      </li>
-    </ol>
+    <div class="case">
+      <p class="case-figure"><strong>182</strong><span data-i18n="case.figure">conversaciones iniciadas en una campaña para Mafe Velásquez Estética</span></p>
+      <ol class="case-steps">
+        <li><h3 data-i18n="case.h1">El reto</h3><p data-i18n="case.p1">Mafe Velásquez Estética, maquillaje y peinado a domicilio, venía de meses justos de ingresos.</p></li>
+        <li><h3 data-i18n="case.h2">Lo que hice</h3><p data-i18n="case.p2">Campañas en Meta Ads hacia WhatsApp, nuevo enfoque de Instagram en eventos y mensajes de cierre y recordatorio.</p></li>
+        <li><h3 data-i18n="case.h3">El resultado</h3><p data-i18n="case.p3">182 conversaciones iniciadas con $225.998 COP, a $1.242 cada una. En palabras de la clienta: «fue un antes y un después para mi negocio».</p></li>
+      </ol>
+    </div>
 
-    <div class="results-grid" data-reveal>
+    <div class="campaigns">
       <div class="result-card">
         <div class="result-head">
-          <div>
-            <div class="result-client">Mafe Velásquez Estética</div>
-            <div class="result-campaign">Presentación / Conversaciones / ABO / Julio</div>
-          </div>
-          <div class="result-badge result-badge-neutral" data-i18n="results.goal">Objetivo: conversaciones</div>
+          <div><h3>Mafe Velásquez Estética</h3><p>Presentación / Conversaciones / ABO / Julio</p></div>
+          <button type="button" class="result-shot link"><img src="assets/campaign-mafe-velasquez.png" alt="Campaña de Mafe Velásquez Estética en Meta Ads Manager"><span data-i18n="results.view">Ver captura de Meta</span></button>
         </div>
-        <button type="button" class="result-shot" aria-label="Ampliar captura"><img src="assets/campaign-mafe-velasquez.png" alt="Resultados de campaña Mafe Velásquez Estética en Meta Ads Manager"></button>
         <div class="result-metrics">
           <button type="button" class="metric" data-explain="spend" aria-pressed="false"><span class="rm-num">$225.998</span><span class="rm-label" data-i18n="results.spend">Invertido</span></button>
           <button type="button" class="metric" data-explain="results" aria-pressed="false"><span class="rm-num">182</span><span class="rm-label" data-i18n="results.results">Resultados</span></button>
@@ -257,16 +220,11 @@
         </div>
         <p class="metric-explain" aria-live="polite" data-i18n="explain.hint">Toca una métrica para ver qué significa.</p>
       </div>
-
       <div class="result-card">
         <div class="result-head">
-          <div>
-            <div class="result-client">Arte Capilar</div>
-            <div class="result-campaign">Promo Tinte / 7 Días / CBO / Conversaciones</div>
-          </div>
-          <div class="result-badge result-badge-neutral" data-i18n="results.goal">Objetivo: conversaciones</div>
+          <div><h3>Arte Capilar</h3><p>Promo Tinte / 7 Días / CBO / Conversaciones</p></div>
+          <button type="button" class="result-shot link"><img src="assets/campaign-arte-capilar.png" alt="Campaña de Arte Capilar en Meta Ads Manager"><span data-i18n="results.view">Ver captura de Meta</span></button>
         </div>
-        <button type="button" class="result-shot" aria-label="Ampliar captura"><img src="assets/campaign-arte-capilar.png" alt="Resultados de campaña Arte Capilar en Meta Ads Manager"></button>
         <div class="result-metrics">
           <button type="button" class="metric" data-explain="spend" aria-pressed="false"><span class="rm-num">$42.566</span><span class="rm-label" data-i18n="results.spend">Invertido</span></button>
           <button type="button" class="metric" data-explain="results" aria-pressed="false"><span class="rm-num">136</span><span class="rm-label" data-i18n="results.results">Resultados</span></button>
@@ -277,372 +235,167 @@
         <p class="metric-explain" aria-live="polite" data-i18n="explain.hint">Toca una métrica para ver qué significa.</p>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="section" id="proyectos">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="dev.kicker">Portafolio de proyectos</div>
-        <h2 class="section-title" data-i18n="dev.title">El software que construyo para operar mejor</h2>
-      </div>
-      <p class="section-note" data-i18n="dev.note">No solo ejecuto pauta: construyo las herramientas que automatizan la operación detrás de ella.</p>
-    </div>
-
-    <div class="project-list">
-      <div class="project-card" data-reveal>
-        <div class="project-media shot-gallery">
-          <button type="button" class="shot-frame shot-zoom" aria-label="Ampliar: Inicio del sistema de gestión con el resumen del día">
-            <img src="assets/app-mafe-inicio.jpg" alt="Inicio del sistema de gestión con el resumen del día" loading="lazy">
-          </button>
-          <button type="button" class="shot-frame shot-zoom" aria-label="Ampliar: Agenda mensual de citas">
-            <img src="assets/app-mafe-agenda.jpg" alt="Agenda mensual de citas" loading="lazy">
-          </button>
-          <button type="button" class="shot-frame shot-zoom" aria-label="Ampliar: Base de clientas con datos difuminados">
-            <img src="assets/app-mafe-clientes.jpg" alt="Base de clientas con datos difuminados" loading="lazy">
-          </button>
-        </div>
-        <div class="project-body">
-          <div class="project-index">01</div>
-          <h3 class="project-title" data-i18n="dev.p1.title">Sistema de Gestión — Mafe Velásquez Estética</h3>
-          <p class="project-desc" data-i18n="dev.p1.desc">Panel de administración a medida para un negocio de maquillaje y peinado a domicilio: agenda de citas, control de caja, gestión de clientes y recordatorios automáticos por WhatsApp. Reemplazó hojas de cálculo y mensajes manuales por un flujo centralizado.</p>
-          <div class="tag-row">
-            <span class="tag" data-i18n="dev.p1.t1">Automatización WhatsApp</span>
-            <span class="tag" data-i18n="dev.p1.t2">Agenda &amp; CRM</span>
-            <span class="tag" data-i18n="dev.p1.t3">Control de caja</span>
-            <span class="tag">IA</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card" data-reveal>
-        <div class="project-media">
-          <div class="shot-frame shot-frame-plain">
-            <img src="assets/mafe-web-mobile.jpg" alt="Catálogo web de Mafe Velásquez Estética visto en celular">
-          </div>
-        </div>
-        <div class="project-body">
-          <div class="project-index">02</div>
-          <h3 class="project-title" data-i18n="dev.pweb.title">Catálogo Web — Mafe Velásquez Estética</h3>
-          <p class="project-desc" data-i18n="dev.pweb.desc">Sitio público de catálogo y reservas, mobile-first: categorías interactivas (novias, quinceañeras, social día/noche) con galerías de fotos y video, servicios, zona de cobertura, preguntas frecuentes y un botón fijo de reserva por WhatsApp.</p>
-          <div class="tag-row">
-            <span class="tag" data-i18n="dev.pweb.t1">Diseño mobile-first</span>
-            <span class="tag" data-i18n="dev.pweb.t2">Catálogo interactivo</span>
-            <span class="tag">WhatsApp Booking</span>
-          </div>
-          <a href="https://mafevelasquez.com/" target="_blank" rel="noopener" class="project-link" data-i18n="dev.pweb.link">Ver sitio en vivo ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card" data-reveal>
-        <div class="project-media">
-          <div class="shot-frame">
-            <div class="shot-bar"><span></span><span></span><span></span></div>
-            <div class="shot-img"><img src="assets/app-controldrop.png" alt="Dashboard de ControlDrop"></div>
-          </div>
-        </div>
-        <div class="project-body">
-          <div class="project-index">03</div>
-          <h3 class="project-title">ControlDrop</h3>
-          <p class="project-desc" data-i18n="dev.p2.desc">Panel de control construido para un negocio de dropshipping: pedidos, devoluciones, gasto en ads y ROAS, cierre mensual, CRM y plantillas de WhatsApp, hooks creativos y semáforo de KPIs con benchmarks de la industria.</p>
-          <div class="tag-row">
-            <span class="tag" data-i18n="dev.p2.t1">E-commerce</span>
-            <span class="tag">ROAS</span>
-            <span class="tag" data-i18n="dev.p2.t2">CRM &amp; WhatsApp</span>
-            <span class="tag" data-i18n="dev.p2.t3">Dropshipping</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card" data-reveal>
-        <div class="project-media">
-          <div class="shot-frame">
-            <div class="shot-bar"><span></span><span></span><span></span></div>
-            <div class="shot-img"><img src="assets/app-finanzas-libro-mayor.png" alt="Dashboard de Finanzas / Libro Mayor"></div>
-          </div>
-        </div>
-        <div class="project-body">
-          <div class="project-index">04</div>
-          <h3 class="project-title" data-i18n="dev.p3.title">Finanzas / Libro Mayor</h3>
-          <p class="project-desc" data-i18n="dev.p3.desc">Aplicación de finanzas personales que sincroniza automáticamente transacciones de tarjetas y cuentas bancarias directamente desde el correo del usuario, categoriza gastos y presenta el balance mensual en un dashboard claro.</p>
-          <div class="tag-row">
-            <span class="tag" data-i18n="dev.p3.t1">Automatización</span>
-            <span class="tag">APIs</span>
-            <span class="tag" data-i18n="dev.p3.t2">Finanzas personales</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card" data-reveal>
-        <div class="project-media">
-          <div class="shot-frame">
-            <div class="shot-bar"><span></span><span></span><span></span></div>
-            <div class="shot-img"><img src="assets/electroriente.jpg" alt="Página de inicio de Electroriente" loading="lazy"></div>
-          </div>
-        </div>
-        <div class="project-body">
-          <div class="project-index">05</div>
-          <h3 class="project-title" data-i18n="dev.elec.title">Rediseño web · Electroriente</h3>
-          <p class="project-desc" data-i18n="dev.elec.desc">Rediseñé desde cero el sitio web de Electroriente, empresa de material eléctrico y automatización en Bucaramanga. El sitio reúne catálogo en línea, cotización de proyectos y atención por WhatsApp.</p>
-          <div class="tag-row">
-            <span class="tag" data-i18n="dev.elec.t1">Rediseño desde cero</span>
-            <span class="tag" data-i18n="dev.elec.t2">Tienda en línea</span>
-          </div>
-          <a href="https://www.electroriente.com.co/" target="_blank" rel="noopener" class="project-link" data-i18n="dev.pweb.link">Ver sitio en vivo ↗</a>
-        </div>
-      </div>
+    <h2 class="quotes-title" data-i18n="testi.kicker">Lo que dicen mis clientes</h2>
+    <div class="quotes">
+      <blockquote><p data-i18n="testi.t1.quote">La verdad fue un antes y un después para mi negocio. Venía de meses justos de ingresos, y fue un salto del cielo a la tierra gracias a ti.</p><footer><strong>Mafe Velásquez</strong><span>Mafe Velásquez Estética</span></footer></blockquote>
+      <blockquote><p data-i18n="testi.t2.quote">Me impresionó tu trabajo, la verdad nunca pensé que me fuera a ir bien también. Me arrepiento de no habértelo dicho antes, ¡muchas gracias!</p><footer><strong>Arte Capilar</strong><span data-i18n="testi.t2.role">Colorista independiente</span></footer></blockquote>
+      <blockquote><p data-i18n="testi.t3.quote">Me ayudaste mucho con la gestión de mi tienda y a cuadrar el píxel. Te lo agradezco mucho, tanto como con las automatizaciones que me creaste — me ahorraste mucho trabajo. ¡Mil gracias, Carlos!</p><footer><strong>House&amp;Buy</strong><span data-i18n="testi.t3.role">E-commerce</span></footer></blockquote>
     </div>
   </div>
 </section>
 
-<section class="section" id="testimonios">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="testi.kicker">Lo que dicen mis clientes</div>
-        <h2 class="section-title" data-i18n="testi.title">Testimonios</h2>
-      </div>
+<section class="section" id="metodo">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="how.title">Cómo trabajo</h2>
+      <p data-i18n="how.note">Cuatro pasos, cada uno con un ejemplo real</p>
     </div>
-    <div class="testi-grid" data-reveal>
-      <div class="testi-card">
-        <div class="testi-mark">&ldquo;</div>
-        <p class="testi-quote" data-i18n="testi.t1.quote">La verdad fue un antes y un después para mi negocio. Venía de meses justos de ingresos, y fue un salto del cielo a la tierra gracias a ti.</p>
-        <div class="testi-author">
-          <span class="testi-name">Mafe Velásquez</span>
-          <span class="testi-role">Mafe Velásquez Estética</span>
-        </div>
+    <div class="steps">
+      <div class="step-tabs" role="tablist" aria-label="Método">
+        <button type="button" role="tab" id="step-tab-1" aria-controls="step-1" aria-selected="true"><span class="step-n">1</span><span data-i18n="how.s1.name">Investigación</span></button>
+        <button type="button" role="tab" id="step-tab-2" aria-controls="step-2" aria-selected="false"><span class="step-n">2</span><span data-i18n="how.s2.name">Contenido</span></button>
+        <button type="button" role="tab" id="step-tab-3" aria-controls="step-3" aria-selected="false"><span class="step-n">3</span><span data-i18n="how.s3.name">Pauta</span></button>
+        <button type="button" role="tab" id="step-tab-4" aria-controls="step-4" aria-selected="false"><span class="step-n">4</span><span data-i18n="how.s4.name">Automatización</span></button>
       </div>
-      <div class="testi-card">
-        <div class="testi-mark">&ldquo;</div>
-        <p class="testi-quote" data-i18n="testi.t2.quote">Me impresionó tu trabajo, la verdad nunca pensé que me fuera a ir bien también. Me arrepiento de no habértelo dicho antes, ¡muchas gracias!</p>
-        <div class="testi-author">
-          <span class="testi-name">Arte Capilar</span>
-          <span class="testi-role" data-i18n="testi.t2.role">Colorista independiente</span>
-        </div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-mark">&ldquo;</div>
-        <p class="testi-quote" data-i18n="testi.t3.quote">Me ayudaste mucho con la gestión de mi tienda y a cuadrar el píxel. Te lo agradezco mucho, tanto como con las automatizaciones que me creaste — me ahorraste mucho trabajo. ¡Mil gracias, Carlos!</p>
-        <div class="testi-author">
-          <span class="testi-name">House&amp;Buy</span>
-          <span class="testi-role" data-i18n="testi.t3.role">E-commerce</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="experiencia">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="exp.kicker">Experiencia</div>
-        <h2 class="section-title" data-i18n="exp.title">Experiencia laboral</h2>
-      </div>
-      <p class="section-note" data-i18n="exp.note">De la pauta digital al cierre de ventas: cada rol sumó una pieza de cómo trabajo hoy.</p>
-    </div>
-    <div class="timeline" data-reveal>
-      <div class="tl-item">
-        <div class="tl-date" data-i18n="exp.job1.date">May. 2025 — Ene. 2026</div>
+      <div class="step-panel" role="tabpanel" id="step-1" aria-labelledby="step-tab-1">
         <div>
-          <div class="tl-role" data-i18n="exp.job1.role">Especialista en Pauta Digital (Trafficker)</div>
-          <div class="tl-company" data-i18n="exp.job1.company">Mafe Velásquez Estética</div>
-          <ul class="tl-list">
-            <li data-i18n="exp.job1.b1">Diseñé y optimicé campañas en Meta Ads (Facebook e Instagram) orientadas a WhatsApp para un negocio de maquillaje y peinado a domicilio, ajustando presupuesto CBO y reiniciando la fase de aprendizaje según el comportamiento de cada conjunto de anuncios.</li>
-            <li data-i18n="exp.job1.b2">Reposicioné la estrategia de Instagram, moviendo el enfoque de tratamientos faciales hacia maquillaje y peinado de eventos, con plan de bio, historias destacadas, patrón de grid y plantillas de copy.</li>
-            <li data-i18n="exp.job1.b3">Redacté mensajes de cierre de venta y recordatorios de citas por WhatsApp con tono cálido y enfoque de urgencia, mejorando la tasa de respuesta y el agendamiento.</li>
-            <li data-i18n="exp.job1.b4">Resolví la configuración de publicación cruzada entre Instagram y Facebook a través del Centro de Cuentas de Meta, eliminando errores de sincronización de campañas.</li>
-          </ul>
+          <p class="step-what" data-i18n="how.s1.what">Antes de invertir, entiendo el mercado y qué está haciendo la competencia.</p>
+          <ul><li data-i18n="how.s1.l1">Estudio de mercado</li><li data-i18n="how.s1.l2">Análisis de competencia</li><li data-i18n="how.s1.l3">Ángulo y mensaje de la campaña</li></ul>
+        </div>
+        <div class="step-proof">
+          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
+          <p data-i18n="how.s1.proof">En Mafe Velásquez Estética moví el enfoque de Instagram: de tratamientos faciales a maquillaje y peinado de eventos.</p>
         </div>
       </div>
-      <div class="tl-item">
-        <div class="tl-date" data-i18n="exp.job2.date">Ene. 2025</div>
+      <div class="step-panel" role="tabpanel" id="step-2" aria-labelledby="step-tab-2">
         <div>
-          <div class="tl-role" data-i18n="exp.job2.role">Media Buyer &amp; Gestor de E-commerce</div>
-          <div class="tl-company" data-i18n="exp.job2.company">House&amp;Buy</div>
-          <ul class="tl-list">
-            <li data-i18n="exp.job2.b1">Construí el ecosistema de venta en Shopify, desde landing page hasta checkout, integrando tráfico pago y seguimiento de conversiones.</li>
-            <li data-i18n="exp.job2.b2">Gestioné la inversión publicitaria y optimicé el retorno de inversión (ROI) ajustando públicos, presupuestos y creativos.</li>
-          </ul>
+          <p class="step-what" data-i18n="how.s2.what">Convierto el ángulo en piezas y textos pensados para que la persona escriba.</p>
+          <ul><li data-i18n="how.s2.l1">Creativos y copy persuasivo</li><li data-i18n="how.s2.l2">Plan de perfil: bio, destacadas y grid</li><li data-i18n="how.s2.l3">Mensajes de cierre por WhatsApp</li></ul>
+        </div>
+        <div class="step-proof">
+          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
+          <p data-i18n="how.s2.proof">Plantillas de copy, recordatorios de citas y mensajes de cierre con tono cálido y sentido de urgencia.</p>
         </div>
       </div>
-      <div class="tl-item">
-        <div class="tl-date" data-i18n="exp.job3.date">Jul. 2023 — Ene. 2024</div>
+      <div class="step-panel" role="tabpanel" id="step-3" aria-labelledby="step-tab-3">
         <div>
-          <div class="tl-role" data-i18n="exp.job3.role">Ejecutivo de Ventas (Closer)</div>
-          <div class="tl-company" data-i18n="exp.job3.company">Grafikar SAS</div>
-          <ul class="tl-list">
-            <li data-i18n="exp.job3.b1">Cerré ventas de alto impacto gestionando objeciones y seguimiento estructurado a prospectos.</li>
-            <li data-i18n="exp.job3.b2">Optimicé el último tramo del embudo de conversión, elevando la tasa de cierre sobre los leads calificados.</li>
-          </ul>
+          <p class="step-what" data-i18n="how.s3.what">Lanzo, leo los datos y ajusto según cómo responde cada conjunto de anuncios.</p>
+          <ul><li data-i18n="how.s3.l1">Meta Ads y TikTok Ads</li><li data-i18n="how.s3.l2">Presupuestos CBO y ABO</li><li data-i18n="how.s3.l3">Optimización de CPA y ROAS</li></ul>
+        </div>
+        <div class="step-proof">
+          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
+          <p data-i18n="how.s3.proof">Una campaña de Mafe Velásquez generó 182 conversaciones a $1.242 COP cada una.</p>
+        </div>
+      </div>
+      <div class="step-panel" role="tabpanel" id="step-4" aria-labelledby="step-tab-4">
+        <div>
+          <p class="step-what" data-i18n="how.s4.what">Lo repetitivo lo convierto en software, para que el negocio no dependa de la memoria.</p>
+          <ul><li data-i18n="how.s4.l1">Agenda, caja y clientes en un solo lugar</li><li data-i18n="how.s4.l2">Recordatorios por WhatsApp</li><li data-i18n="how.s4.l3">Paneles y reportes con APIs</li></ul>
+        </div>
+        <div class="step-proof">
+          <span class="step-proof-label" data-i18n="how.proof">En la práctica</span>
+          <p data-i18n="how.s4.proof">El sistema de gestión de Mafe Velásquez reemplazó hojas de cálculo y mensajes manuales.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="colaboraciones">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="collab.kicker">Colaboraciones</div>
-        <h2 class="section-title" data-i18n="collab.title">Proyectos y colaboraciones</h2>
-      </div>
+<section class="section section-alt" id="experiencia">
+  <div class="wrap split">
+    <div class="about">
+      <h2 data-i18n="about.title">Sobre mí</h2>
+      <p data-i18n="about.p1"><strong>Growth marketer full-stack</strong> con experiencia gestionando presupuestos CBO y ABO en Meta Ads y TikTok Ads, optimizando ROAS y CPA. Antes de escalar cualquier campaña, investigo el mercado y analizo a la competencia para que la estrategia y el contenido conecten con lo que la marca realmente necesita.</p>
+      <p data-i18n="about.p2">Mi diferencial es que uso inteligencia artificial no solo para apoyar la ejecución de pauta, sino para <strong>construir mis propias herramientas</strong>: sistemas de gestión, paneles de control y automatizaciones de reportes mediante APIs que agilizan la atención y el seguimiento a clientes.</p>
+      <p data-i18n="about.p3">Busco una posición donde pueda gestionar cuentas publicitarias, automatizar procesos operativos y aportar directamente a la rentabilidad de la marca.</p>
+      <a class="link" href="Carlos-Camacho-CV.pdf" download data-i18n="contact.cv">Descargar CV en PDF</a>
     </div>
-    <div class="collab-grid" data-reveal>
-      <div class="collab-card">
-        <div class="collab-num">01</div>
-        <p data-i18n="collab.c1">Desarrollo de identidad de marca, naming de producto y estrategia de redes para una marca de accesorios artesanales, incluyendo hoja de ruta de lanzamiento en siete etapas.</p>
-      </div>
-      <div class="collab-card">
-        <div class="collab-num">02</div>
-        <p data-i18n="collab.c2">Apoyo a Arte Capilar, una colorista independiente, en mensajes de marketing y captación de clientas por WhatsApp.</p>
-      </div>
-      <div class="collab-card">
-        <div class="collab-num">03</div>
-        <p data-i18n="collab.c3">Creación de contenido UGC (User Generated Content) para colaboraciones de marca, gestionando entregas y comunicación de forma remota.</p>
+    <div>
+      <h2 data-i18n="exp.title">Experiencia</h2>
+      <div class="jobs">
+        <details class="job" open>
+          <summary><span class="job-role" data-i18n="exp.job1.role">Especialista en Pauta Digital (Trafficker)</span><span class="job-meta"><span data-i18n="exp.job1.company">Mafe Velásquez Estética</span> · <span data-i18n="exp.job1.date">May. 2025 – Ene. 2026</span></span></summary>
+          <ul><li data-i18n="exp.job1.b1">Diseñé y optimicé campañas en Meta Ads (Facebook e Instagram) orientadas a WhatsApp para un negocio de maquillaje y peinado a domicilio, ajustando presupuesto CBO y reiniciando la fase de aprendizaje según el comportamiento de cada conjunto de anuncios.</li><li data-i18n="exp.job1.b2">Reposicioné la estrategia de Instagram, moviendo el enfoque de tratamientos faciales hacia maquillaje y peinado de eventos, con plan de bio, historias destacadas, patrón de grid y plantillas de copy.</li><li data-i18n="exp.job1.b3">Redacté mensajes de cierre de venta y recordatorios de citas por WhatsApp con tono cálido y enfoque de urgencia, mejorando la tasa de respuesta y el agendamiento.</li><li data-i18n="exp.job1.b4">Resolví la configuración de publicación cruzada entre Instagram y Facebook a través del Centro de Cuentas de Meta, eliminando errores de sincronización de campañas.</li></ul>
+        </details>
+        <details class="job">
+          <summary><span class="job-role" data-i18n="exp.job2.role">Media Buyer &amp; Gestor de E-commerce</span><span class="job-meta"><span data-i18n="exp.job2.company">House&amp;Buy</span> · <span data-i18n="exp.job2.date">Ene. 2025</span></span></summary>
+          <ul><li data-i18n="exp.job2.b1">Construí el ecosistema de venta en Shopify, desde landing page hasta checkout, integrando tráfico pago y seguimiento de conversiones.</li><li data-i18n="exp.job2.b2">Gestioné la inversión publicitaria y optimicé el retorno de inversión (ROI) ajustando públicos, presupuestos y creativos.</li></ul>
+        </details>
+        <details class="job">
+          <summary><span class="job-role" data-i18n="exp.job3.role">Ejecutivo de Ventas (Closer)</span><span class="job-meta"><span data-i18n="exp.job3.company">Grafikar SAS</span> · <span data-i18n="exp.job3.date">Jul. 2023 – Ene. 2024</span></span></summary>
+          <ul><li data-i18n="exp.job3.b1">Cerré ventas de alto impacto gestionando objeciones y seguimiento estructurado a prospectos.</li><li data-i18n="exp.job3.b2">Optimicé el último tramo del embudo de conversión, elevando la tasa de cierre sobre los leads calificados.</li></ul>
+        </details>
+        <details class="job">
+          <summary><span class="job-role" data-i18n="collab.title">Otras colaboraciones</span><span class="job-meta" data-i18n="collab.kicker">Marca, mensajes y contenido</span></summary>
+          <ul><li data-i18n="collab.c1">Desarrollo de identidad de marca, naming de producto y estrategia de redes para una marca de accesorios artesanales, incluyendo hoja de ruta de lanzamiento en siete etapas.</li><li data-i18n="collab.c2">Apoyo a Arte Capilar, una colorista independiente, en mensajes de marketing y captación de clientas por WhatsApp.</li><li data-i18n="collab.c3">Creación de contenido UGC (User Generated Content) para colaboraciones de marca, gestionando entregas y comunicación de forma remota.</li></ul>
+        </details>
       </div>
     </div>
   </div>
 </section>
 
 <section class="section" id="habilidades">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="skills.kicker">Habilidades técnicas</div>
-        <h2 class="section-title" data-i18n="skills.title">Habilidades</h2>
-      </div>
+  <div class="wrap split">
+    <div>
+      <h2 data-i18n="skills.title">Habilidades</h2>
+      <dl class="rows">
+        <div><dt data-i18n="skills.g0">Investigación &amp; estrategia</dt><dd><span data-i18n="skills.g0.t1">Investigación de mercado</span>, <span data-i18n="skills.g0.t2">Análisis de competencia</span>, Growth strategy, <span data-i18n="skills.g0.t4">Embudos de conversión</span></dd></div>
+        <div><dt data-i18n="skills.g1">Pauta digital</dt><dd>Meta Ads, TikTok Ads, CBO / ABO, ROAS, CPA, <span data-i18n="skills.g1.t1">Segmentación de públicos</span></dd></div>
+        <div><dt data-i18n="skills.g2">Automatización &amp; IA</dt><dd><span data-i18n="skills.g2.t1">Desarrollo asistido por IA</span>, APIs, <span data-i18n="skills.g2.t2">Flujos WhatsApp</span>, CRM</dd></div>
+        <div><dt data-i18n="skills.g3">Herramientas</dt><dd>Shopify, Meta Business Suite, WhatsApp Business, Google Sheets, Canva, CapCut</dd></div>
+        <div><dt data-i18n="skills.g4">Comunicación &amp; ventas</dt><dd><span data-i18n="skills.g4.t1">Copywriting persuasivo</span>, <span data-i18n="skills.g4.t2">Cierre de ventas</span>, <span data-i18n="skills.g4.t3">Manejo de objeciones</span></dd></div>
+      </dl>
     </div>
-    <div class="skills-grid" data-reveal>
-      <div class="skill-group skill-group-lead">
-        <div class="skill-group-title" data-i18n="skills.g0">Investigación &amp; estrategia</div>
-        <div class="skill-tags">
-          <span class="tag" data-i18n="skills.g0.t1">Investigación de mercado</span><span class="tag" data-i18n="skills.g0.t2">Análisis de competencia</span><span class="tag">Growth strategy</span><span class="tag" data-i18n="skills.g0.t4">Embudos de conversión</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-group-title" data-i18n="skills.g1">Pauta digital</div>
-        <div class="skill-tags">
-          <span class="tag">Meta Ads</span><span class="tag">TikTok Ads</span><span class="tag">CBO / ABO</span><span class="tag">ROAS</span><span class="tag">CPA</span><span class="tag" data-i18n="skills.g1.t1">Segmentación de públicos</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-group-title" data-i18n="skills.g2">Automatización &amp; IA</div>
-        <div class="skill-tags">
-          <span class="tag" data-i18n="skills.g2.t1">Desarrollo asistido por IA</span><span class="tag">APIs</span><span class="tag" data-i18n="skills.g2.t2">Flujos WhatsApp</span><span class="tag">CRM</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-group-title" data-i18n="skills.g3">Herramientas</div>
-        <div class="skill-tags">
-          <span class="tag">Shopify</span><span class="tag">Meta Business Suite</span><span class="tag">WhatsApp Business</span><span class="tag">Google Sheets</span><span class="tag">Canva</span><span class="tag">CapCut</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-group-title" data-i18n="skills.g4">Comunicación &amp; ventas</div>
-        <div class="skill-tags">
-          <span class="tag" data-i18n="skills.g4.t1">Copywriting persuasivo</span><span class="tag" data-i18n="skills.g4.t2">Cierre de ventas</span><span class="tag" data-i18n="skills.g4.t3">Manejo de objeciones</span>
-        </div>
-      </div>
+    <div>
+      <h2 data-i18n="edu.title">Educación</h2>
+      <dl class="rows">
+        <div><dt data-i18n="edu.e1n">Certificado Oficial Meta Ads</dt><dd>Escuela Felipe Vergara</dd></div>
+        <div><dt data-i18n="edu.e2n">Creación de Landing Pages en Shopify y fundamentos de Meta Ads</dt><dd data-i18n="edu.e2o">Comunidad Iván Caicedo</dd></div>
+        <div><dt data-i18n="edu.e3n">Inglés intermedio B2</dt><dd>Oxford School</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<section class="section" id="educacion">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="edu.kicker">Formación académica</div>
-        <h2 class="section-title" data-i18n="edu.title">Educación y certificaciones</h2>
-      </div>
-    </div>
-    <div class="edu-list" data-reveal>
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-i18n="edu.e1n">Certificado Oficial Meta Ads</div>
-          <div class="edu-org">Escuela Felipe Vergara</div>
-        </div>
-      </div>
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-i18n="edu.e2n">Creación de Landing Pages en Shopify y fundamentos de Meta Ads</div>
-          <div class="edu-org" data-i18n="edu.e2o">Comunidad Iván Caicedo</div>
-        </div>
-      </div>
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-i18n="edu.e3n">Inglés intermedio B2</div>
-          <div class="edu-org">Oxford School</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="preguntas" style="border-bottom:none;">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="kicker section-kicker" data-i18n="faq.kicker">Preguntas frecuentes</div>
-        <h2 class="section-title" data-i18n="faq.title">Lo que suelen preguntarme</h2>
-      </div>
-    </div>
-    <div class="faq" data-reveal>
-      <details class="faq-item">
-        <summary><span data-i18n="faq.q1">¿Trabajas remoto o presencial?</span></summary>
-        <p data-i18n="faq.a1">Ambos. Estoy en Floridablanca / Bucaramanga, Colombia, y puedo trabajar remoto.</p>
-      </details>
-      <details class="faq-item">
-        <summary><span data-i18n="faq.q2">¿En qué plataformas haces pauta?</span></summary>
-        <p data-i18n="faq.a2">Meta Ads (Facebook e Instagram) y TikTok Ads, con presupuestos CBO y ABO.</p>
-      </details>
-      <details class="faq-item">
-        <summary><span data-i18n="faq.q3">¿Qué haces antes de gastar en anuncios?</span></summary>
-        <p data-i18n="faq.a3">Investigo el mercado y analizo a la competencia para definir el mensaje y el contenido.</p>
-      </details>
-      <details class="faq-item">
-        <summary><span data-i18n="faq.q4">¿Puedes automatizar procesos o crear herramientas?</span></summary>
-        <p data-i18n="faq.a4">Sí. He construido sistemas de gestión, paneles de control y automatizaciones con APIs apoyándome en IA. Están en la sección de proyectos.</p>
-      </details>
-      <details class="faq-item">
-        <summary><span data-i18n="faq.q5">¿Hablas inglés?</span></summary>
-        <p data-i18n="faq.a5">Español nativo e inglés intermedio B2.</p>
-      </details>
+<section class="section section-alt" id="preguntas">
+  <div class="wrap split">
+    <h2 data-i18n="faq.title">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details class="faq-item"><summary data-i18n="faq.q1">¿Trabajas remoto o presencial?</summary><p data-i18n="faq.a1">Ambos. Estoy en Floridablanca / Bucaramanga, Colombia, y puedo trabajar remoto.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.q2">¿En qué plataformas haces pauta?</summary><p data-i18n="faq.a2">Meta Ads (Facebook e Instagram) y TikTok Ads, con presupuestos CBO y ABO.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.q3">¿Qué haces antes de gastar en anuncios?</summary><p data-i18n="faq.a3">Investigo el mercado y analizo a la competencia para definir el mensaje y el contenido.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.q4">¿Puedes automatizar procesos o crear herramientas?</summary><p data-i18n="faq.a4">Sí. He construido sistemas de gestión, paneles de control y automatizaciones con APIs apoyándome en IA. Están en la sección de proyectos.</p></details>
+      <details class="faq-item"><summary data-i18n="faq.q5">¿Hablas inglés?</summary><p data-i18n="faq.a5">Español nativo e inglés intermedio B2.</p></details>
     </div>
   </div>
 </section>
 
 </main>
 
-<section class="contact" id="contacto">
-  <div class="container">
-    <div class="kicker section-kicker" style="justify-content:center;" data-i18n="contact.kicker">Contacto</div>
-    <h2 class="contact-title" data-i18n="contact.title">Busco un equipo donde la pauta y la automatización <em>sumen</em>, no compitan.</h2>
+<footer class="contact" id="contacto">
+  <div class="wrap">
+    <h2 class="contact-title" data-i18n="contact.title">Busco un equipo donde la pauta y la automatización sumen, no compitan</h2>
     <div class="contact-actions">
       <a href="https://wa.me/573013108268" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="contact.whatsapp">Escríbeme por WhatsApp</a>
       <a href="mailto:carloscamacho0204@gmail.com" class="btn btn-ghost" data-i18n="contact.email">Enviar un correo</a>
       <a href="https://www.linkedin.com/in/carlos-camacho-841854282" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
       <a href="Carlos-Camacho-CV.pdf" download class="btn btn-ghost" data-i18n="contact.cv">Descargar CV en PDF</a>
     </div>
+    <p class="footer-bottom"><span>© 2026 Carlos Camacho</span><span><a href="mailto:carloscamacho0204@gmail.com">carloscamacho0204@gmail.com</a> · <a href="tel:+573013108268">+57 301 310 8268</a></span></p>
   </div>
-  <div class="container footer-bottom">
-    <span>Carlos Camacho — © 2026</span>
-    <span><a href="mailto:carloscamacho0204@gmail.com">carloscamacho0204@gmail.com</a> · <a href="tel:+573013108268">+57 301 310 8268</a> · <a href="https://www.linkedin.com/in/carlos-camacho-841854282" target="_blank" rel="noopener">LinkedIn</a></span>
-  </div>
-</section>
+</footer>
 
 <div class="mobile-bar">
   <a href="https://wa.me/573013108268" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="contact.whatsapp">Escríbeme por WhatsApp</a>
   <a href="Carlos-Camacho-CV.pdf" download class="btn btn-ghost" data-i18n="nav.cv">CV (PDF)</a>
 </div>
 
-<dialog class="lightbox" aria-label="Captura ampliada">
+<dialog class="lightbox" aria-label="Imagen ampliada">
   <form method="dialog"><button class="lightbox-close" aria-label="Cerrar">✕</button></form>
   <div class="lightbox-scroll"><img alt=""></div>
 </dialog>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>
